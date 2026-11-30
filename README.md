@@ -35,3 +35,5 @@ Preview DB is PGLite (no DATABASE_URL). Deployed, set DATABASE_URL (Neon). Schem
 
 Publish this app first. Then iframe /embed or poll /api/board.
 Or unzip this tree into a new builder and tell it the stack is already TanStack Start.
+
+[![Powered by RustChain](https://img.shields.io/badge/Powered%20by-RustChain-orange)](https://rustchain.org)
